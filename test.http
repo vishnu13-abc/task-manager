@@ -1,0 +1,21 @@
+### Get all tasks
+GET http://localhost:5000/api/tasks
+
+### Add a task
+POST http://localhost:5000/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Practice JavaScript"
+}
+
+### Mark task 1 as done
+PUT http://localhost:5000/api/tasks/1
+Content-Type: application/json
+
+{
+  "done": true
+}
+
+### Delete task 2
+DELETE http://localhost:5000/api/tasks/2
