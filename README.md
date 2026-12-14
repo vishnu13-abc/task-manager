@@ -1,3 +1,4 @@
+![Task Manager screenshot](screenshot.png)
 # Task Manager
 
 A full stack task manager where you can add, complete and delete tasks.
